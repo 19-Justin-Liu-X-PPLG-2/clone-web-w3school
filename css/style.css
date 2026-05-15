@@ -1,0 +1,464 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+nav,
+.nav-kiri,
+.nav-kanan,
+.link-kiri,
+.link-kanan,
+.search-bar {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+nav {
+    width: "100%";
+    justify-content: space-around;
+    background-color: white;
+}
+
+.link-kiri p {
+    padding: 1rem;
+    cursor: pointer;
+}
+
+.link-kiri p:hover {
+    background-color: green;
+    color: white;
+}
+
+.link-kiri p:last-child {
+    margin-right: 1rem;
+}
+
+.link-kiri p:first-child {
+    margin-left: 1rem;
+}
+
+#logo-w3 {
+    width: 4rem;
+}
+
+#dots {
+    width: 2rem;
+    margin-left: 1rem;
+    cursor: pointer;
+}
+
+.search-bar {
+    border: 1px solid black;
+    padding-block: 8px;
+    padding-inline: 10px;
+    border-radius: 9999px;
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+}
+
+.search-bar input::placeholder {
+    font-style: italic;
+}
+
+#search-icon {
+    width: 18px;
+    cursor: pointer;
+}
+
+.link-kanan {
+    gap: 1rem;
+    cursor: pointer;
+}
+
+.nav-kanan {
+    gap: 1rem;
+}
+
+.nav-kanan button {
+    background-color: green;
+    border: none;
+    padding-block: 12px;
+    padding-inline: 22px;
+    color: white;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.nav-kanan button:hover {
+    background-color: darkgreen;
+}
+
+.languages {
+    background-color: #282a35;
+    display: flex;
+    flex-direction: row;
+    text-wrap: nowrap;
+    overflow: hidden;
+    padding-inline: 4.2rem;
+
+}
+
+.languages a {
+    padding-inline: 1rem;
+    padding-block: 0.5rem;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.languages a:hover {
+    background-color: black;
+}
+
+header {
+    position: fixed;
+    top: 0;
+    inset: 0;
+    width: "100%";
+    height: fit-content;
+}
+
+.hero {
+    padding-top: 12rem;
+    background-color: #282a35;
+    
+    color: white;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1.8rem;
+}
+
+.hero h1 {
+    font-size: 3.6rem;
+    font-weight: 700;
+}
+
+.hero h2 {
+    font-size: 23px;
+    color: #fdf19f;
+    font-weight: 700;
+}
+
+.hero-search {
+    display: flex;
+    align-items: center;
+    background-color: white;
+    width: 500px;
+    justify-content: space-between;
+    border-radius: 600px;
+}
+
+.hero-search input {
+    background-color: transparent;
+    border: none;
+    outline: none;
+    font-weight: 600;
+    width: 100%;
+    padding-inline: 24px;
+    padding-block: 11px;
+    font-size: 15px;
+}
+
+.icon-search {
+    background-color: #04aa6d;
+    padding-block: 11px;
+    padding-inline: 40px;
+    border-top-right-radius: 600px;
+    border-bottom-right-radius: 600px;
+    cursor: pointer;
+}
+
+.icon-search img {
+    width: 24px;
+}
+
+.icon-search:hover {
+    background-color: #058959;
+} 
+
+.hero a {
+    color: white;
+    font-size: 23px;
+    font-weight: 800;
+}
+
+.hero a:hover {
+    color: #fdf19f;
+
+}
+
+.html-section {
+    background-color: #d9eee1;
+    min-height: 90vh;
+    padding-bottom: 4rem;
+}
+
+.css-section, .js-section {
+    padding-block: 4rem;
+    background-color: #fdf19f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.js-section {
+    background-color: #282a35;
+}
+
+.html-content, .css-content, .js-content {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 8rem;
+    
+}
+
+.html-content-kiri, .css-content-kiri, .js-content-kiri {
+    /* text-align: center; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.html-content-kiri h1, .css-content-kiri h1, .js-content-kiri h1 {
+    font-size: 100px;
+    font-weight: 700;
+}
+
+.js-content-kiri h1 {
+    color: white;
+    font-size: 70px;
+}
+
+.html-content-kiri h4, .css-content-kiri h4, .js-content-kiri h4 {
+    font-size: 19px;
+    font-weight: 600;
+}
+
+.js-content-kiri h4 {
+    color: white;
+}
+
+.html-content-buttons, .css-content-buttons, .js-content-buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.html-content-button, .css-content-button, .js-content-button {
+    border: none;
+    padding-inline: 2.5rem;
+    padding-block: 0.7rem;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 999px;
+    cursor: pointer;
+}
+
+.html-content-buttons .html-content-button:first-child,
+.css-content-buttons .css-content-button:first-child,
+.js-content-buttons .js-content-button:first-child
+{
+    background-color: #04aa6d;
+    color: white;
+}
+
+.html-content-buttons .html-content-button:first-child:hover, 
+.css-content-buttons .css-content-button:first-child:hover,
+.js-content-buttons .js-content-button:first-child:hover
+{
+    background-color: #058959;
+}
+
+
+.html-content-buttons .html-content-button:nth-child(2)
+{
+    background-color: #fdf19f;
+}
+
+.css-content-buttons .css-content-button:nth-child(2) {
+    background-color: #282a35;
+    color: white;
+}
+
+.html-content-buttons .html-content-button:nth-child(3),
+.css-content-buttons .css-content-button:nth-child(3)
+{
+    background-color: #282a35;
+    color: white;
+}
+
+.html-content-buttons .html-content-button:nth-child(3):hover, .css-content-buttons .css-content-button:nth-child(3):hover {
+    background-color: black;
+}
+
+.html-content-buttons .html-content-button:last-child {
+    background-color:pink ;
+}
+
+.css-content-buttons .css-content-button:last-child,
+.js-content-buttons .js-content-button:last-child {
+    background-color: pink;
+    color: black;
+}
+
+.html-content-buttons .html-content-button:last-child:hover,
+.css-content-buttons .css-content-button:last-child:hover,
+.js-content-buttons .js-content-button:last-child:hover {
+    background-color: #cb9aa2;
+}
+
+.html-content-kanan, .css-content-kanan, .js-content-kanan {
+    background-color: white;
+    width: 400px;
+    padding: 16px;
+    min-height: 450px;
+    box-shadow: 0 0.5px 5px black;
+    border-radius: 4px;
+}
+
+.html-content-kanan h3, .css-content-kanan h3, .js-content-kanan h3 {
+    margin-top: 10px;
+    font-size: 22px;
+}
+
+.code-wrapper {
+    display: flex;
+    flex-direction: column;
+    margin-top: 2rem;
+    gap: 4px;
+    border-left: 5px solid #04aa6d;
+    padding-left: 0.8rem;
+    padding-block: 1rem;
+}
+
+code {
+    display: flex;
+    font-size: 16px;
+
+}
+
+.code-wrapper .kode {
+    color: rgb(254, 93, 120);
+}
+
+.code-wrapper .bungkus {
+    color: gray;
+}
+
+.html-content-kanan .html-content-button, .css-content-kanan .css-content-button, .js-content-kanan .js-content-button {
+    background-color: #04aa6d;
+    color: white;
+    margin-top: 1.2rem;
+}
+
+.html-content-kanan .html-content-button:last-child:hover, .css-content-kanan .css-content-button:last-child:hover,
+.js-content-kanan .js-content-button:last-child:hover {
+    background-color: #058959;
+}
+
+.footer svg {
+    fill: white;
+    cursor: pointer;
+}
+   
+.footer svg:hover {
+    fill: yellow;
+}
+.footer {
+  min-height: 65vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-color: #282a35;
+}
+
+.footer .footer-title {
+  width: fit-content;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffe783;
+}
+
+.footer .footer-title img {
+  width: 48px;
+  height: auto;
+}
+
+.footer .footer-tags {
+  margin-top: 2.5rem;
+  display: flex;
+  align-items: center;
+  width: fit-content;
+  margin-inline: auto;
+  gap: 5rem;
+}
+
+.footer .footer-tag {
+  width: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+.footer .footer-tag h2 {
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.footer .footer-tag p {
+  font-size: 12px;
+  font-weight: 600;
+}
+.footer .footer-sosmed {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 4rem;
+  color: white;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.footer .footer-text {
+  width: 80%;
+  text-align: center;
+  margin-top: 1rem;
+  color: white;
+  font-weight: 600;
+  margin-inline: auto;
+  font-size: 12px;
+}
+
+.footer .footer-copyright {
+  width: 80%;
+  text-align: center;
+  margin-top: 1rem;
+  color: white;
+  font-weight: 600;
+  margin-inline: auto;
+  font-size: 12px;
+}
